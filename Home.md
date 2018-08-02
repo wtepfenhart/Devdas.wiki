@@ -4,9 +4,9 @@
 
 Devdas is a Hindi/Sanskrit word meaning “Servant of God.” This interface will “serve” as a way to add new things to an agent in a more transparent way. It is an integration of high-level architectural elements for an intelligent agent. The program uses message broker, RabbitMQ in order to transfer messages from one system to another.
 
-***
-
 This interface is written in Java and Python.
+
+***
 
 ## Table of Contents
 * Key Features
@@ -27,7 +27,7 @@ This interface is written in Java and Python.
 -The Command Service portion of the interface generates commands for another system to handle. This portion sends out something in order to query for statuses from each and any of the systems handled by the interface.
 
 ## How to Use Devdas
-Links to code
+Links to code &
 Examples
 
 ## People/Authors/Contributors
