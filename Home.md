@@ -31,6 +31,8 @@ Links to code &
 Examples
 
 ## People/Authors/Contributors
-William Tepfenhart
-Brandon Johnson
+William Tepfenhart   
+
+Brandon Johnson   
+
 Lauren Niesz
