@@ -1,4 +1,6 @@
-Welcome to Devdas
+# Welcome to Devdas
+
+***
 
 ## Devdas?
 
@@ -10,7 +12,7 @@ This interface is written in Java and Python.
 Exchange
 Routing
 Log
-Command Service
+[Command Service](https://github.com/wtepfenhart/Devdas/wiki/Command-Service)   
 How to Use Devdas
 Contributors
 
