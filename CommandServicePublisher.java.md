@@ -1,4 +1,4 @@
-This java document processes the output of the message and prints out an object (converted using a ToString()) from the Subscriber program, which is the intended message output. 
+This java document processes the output of the message and prints out an object (converted using a ToString()) from the [Subscriber](https://github.com/wtepfenhart/Devdas/wiki/CommandServiceSubscriber.java) program, which is the intended message output. 
 
 The testing method is as follows:
 
