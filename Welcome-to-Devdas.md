@@ -1,7 +1,3 @@
-# Welcome to Devdas
-
-***
-
 ## Devdas?
 
 Devdas is a Hindi/Sanskrit word meaning “Servant of God.” This interface will “serve” as a way to add new things to an agent in a more transparent way. It is an integration of high-level architectural elements for an intelligent agent. The program uses message broker, RabbitMQ in order to transfer messages from one system to another.
