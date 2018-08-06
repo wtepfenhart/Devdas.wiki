@@ -10,7 +10,7 @@ The testing class is as follows:
 
 
 
-`public static void main(String[] args)
+public static void main(String[] args)
     {
         JSONObject o = new JSONObject();
         o.put("Source", "Agent 1");
@@ -39,5 +39,5 @@ The testing class is as follows:
         {
             System.out.println("No command nor response in cmd " + commander1.getCommandID());
         }
-    }`
+    }
 
