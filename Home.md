@@ -25,7 +25,7 @@ The Log portion of the interface logs the details of the interface operations. T
 The Command Service portion of the interface generates commands for another system to handle. This portion sends out something in order to query for statuses from each and any of the systems handled by the interface.
 
 ## How to Use Devdas
-	Links to code; Examples
+	Links to code & Examples
 
 ## People/Authors/Contributors
 William Tepfenhart
