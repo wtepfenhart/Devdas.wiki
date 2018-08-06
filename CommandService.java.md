@@ -8,7 +8,7 @@ This java document consists of various set and get methods as well as true/false
 
 The testing class is as follows:    
 
-`
+```
     public static void main(String[] args)
     {
         JSONObject o = new JSONObject();
@@ -38,4 +38,5 @@ The testing class is as follows:
         {
             System.out.println("No command nor response in cmd " + commander1.getCommandID());
         }
-    }`
+    }
+```
