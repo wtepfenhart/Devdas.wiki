@@ -8,5 +8,34 @@ This java document consists of various set and get methods as well as true/false
 
 The testing class is as follows:    
 
-
-![CommandService.java Test Code](/Users/laurenniesz/Desktop/Tepf/Command Service Code.png)
+`
+    public static void main(String[] args)
+    {
+        JSONObject o = new JSONObject();
+        o.put("Source", "Agent 1");
+        o.put("Destination", "Agent 2");
+        System.out.println(o);
+        
+        CommandService commander1 = new CommandService(o.toJSONString());
+        
+        o.put("Command", "Start");
+        o.put("Response", "");
+        o.put("Explanation", "Why?");
+        CommandService commander2 = new CommandService(o);
+        
+        System.out.println("Com1: " + commander1);
+        System.out.println("Com2: " + commander2);
+        
+        if(commander1.hasCommand())
+        {
+            System.out.println(commander1.getCommand());
+        }
+        else if (commander1.hasResponse())
+        {
+            System.out.println(commander1.getResponse());
+        }
+        else
+        {
+            System.out.println("No command nor response in cmd " + commander1.getCommandID());
+        }
+    }`
