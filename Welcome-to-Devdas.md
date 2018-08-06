@@ -10,7 +10,7 @@ This interface is written in Java and Python.
 * Log
 * [Command Service](https://github.com/wtepfenhart/Devdas/wiki/Command-Service)   
 * How to Use Devdas
-* Contributors
+* [#contributors](Contributors)
 
 ### Exchange
 The Exchange portion of the interface broadcasts messages and any agent interested in receiving this broadcast may access and receive the message.
