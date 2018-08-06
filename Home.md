@@ -9,12 +9,12 @@ Devdas is a Hindi/Sanskrit word meaning “Servant of God.” This interface wil
 This interface is written in Java and Python.
 
 ## Table of Contents
-Exchange
-Routing
-Log
-[Command Service](https://github.com/wtepfenhart/Devdas/wiki/Command-Service)   
-How to Use Devdas
-Contributors
+* Exchange
+* Routing
+* Log
+* [Command Service](https://github.com/wtepfenhart/Devdas/wiki/Command-Service)   
+* How to Use Devdas
+* Contributors
 
 ### Exchange
 The Exchange portion of the interface broadcasts messages and any agent interested in receiving this broadcast may access and receive the message.
@@ -31,7 +31,7 @@ The Command Service portion of the interface generates commands for another syst
 ## How to Use Devdas
 	Links to code & Examples
 
-## People/Authors/Contributors
+## Contributors
 William Tepfenhart   
 
 Brandon Johnson   
