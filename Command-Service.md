@@ -2,5 +2,5 @@ The Command Service portion of the interface generates commands for another syst
 
 Java documents in this package:
 * [Command Service](https://github.com/wtepfenhart/Devdas/wiki/CommandService.java)
-* Command Service Subscriber
-* Command Service Publisher 
+* [Command Service Subscriber](https://github.com/wtepfenhart/Devdas/wiki/CommandServiceSubscriber.java)
+* [Command Service Publisher](https://github.com/wtepfenhart/Devdas/wiki/CommandServicePublisher.java)
