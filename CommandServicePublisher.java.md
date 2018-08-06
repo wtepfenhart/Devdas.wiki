@@ -1,4 +1,4 @@
-This java document processes the output of the message received by the Subscriber. It prints out an object (converted using a ToString()) from the Subscriber program, which is the intended output. 
+This java document processes the output of the message and prints out an object (converted using a ToString()) from the Subscriber program, which is the intended message output. 
 
 The testing method is as follows:
 
