@@ -28,6 +28,8 @@ The Command Service portion of the interface generates commands for another syst
 	Links to code & Examples
 
 ## People/Authors/Contributors
-William Tepfenhart
-Brandon Johnson
+William Tepfenhart   
+
+Brandon Johnson   
+
 Lauren Niesz
