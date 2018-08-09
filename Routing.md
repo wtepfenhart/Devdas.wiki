@@ -1,0 +1,1 @@
+The Routing portion of the interface handles the specificities on the location that the message shall be routed to.
