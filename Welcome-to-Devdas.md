@@ -24,8 +24,14 @@ The Log portion of the interface logs the details of the interface operations. T
 ### Command Service
 The Command Service portion of the interface generates commands for another system to handle. This portion sends out something in order to query for statuses from each and any of the systems handled by the interface.
 
-## How to Use Devdas
-	Links to code & Examples
+## How to Use Devdas   
+### Generic Program   
+_Our "Hello, World"_   
+The generic program is an example of the most minimal amount of code for something to be accessible and usable in the Devdas architecture. This most basic program was created to show the working parts of Devdas- the ability to use a Subscriber in order to take in the data retrieved, and then the ability to push out the given data using a Publisher. 
+
+-insert newly edited generic program code here-
+
+
 
 ## Contributors
 William Tepfenhart   
