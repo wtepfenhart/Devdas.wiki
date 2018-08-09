@@ -5,24 +5,12 @@ Devdas is a Hindi/Sanskrit word meaning “Servant of God.” This interface wil
 This interface is written in Java and Python.
 
 ## Table of Contents
-* Exchange
-* Routing
-* Log
+* [Exchange](https://github.com/wtepfenhart/Devdas/wiki/Exchange)
+* [Routing](https://github.com/wtepfenhart/Devdas/wiki/Routing)
+* [Log](https://github.com/wtepfenhart/Devdas/wiki/Log)
 * [Command Service](https://github.com/wtepfenhart/Devdas/wiki/Command-Service)   
 * How to Use Devdas
 * Contributors
-
-### Exchange
-The Exchange portion of the interface broadcasts messages and any agent interested in receiving this broadcast may access and receive the message.
-
-### Routing
-The Routing portion of the interface handles the specificities on the location that the message shall be routed to.
-
-### Log
-The Log portion of the interface logs the details of the interface operations. There shall be an option to turn on or off this portion. There shall also be an option to have this portion still running in the background. The logs may contain high-level or low-level details, depending on preference.
-
-### Command Service
-The Command Service portion of the interface generates commands for another system to handle. This portion sends out something in order to query for statuses from each and any of the systems handled by the interface.
 
 ## How to Use Devdas   
 ### Generic Program   
