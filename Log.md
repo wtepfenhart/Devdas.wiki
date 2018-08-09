@@ -1,0 +1,1 @@
+The Log portion of the interface logs the details of the interface operations. There shall be an option to turn on or off this portion. There shall also be an option to have this portion still running in the background. The logs may contain high-level or low-level details, depending on preference.
