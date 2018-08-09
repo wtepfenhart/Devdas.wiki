@@ -1,0 +1,1 @@
+The Exchange portion of the interface broadcasts messages and any agent interested in receiving this broadcast may access and receive the message.
