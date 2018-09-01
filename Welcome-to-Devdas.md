@@ -1,11 +1,14 @@
 ## Devdas?
 
-Devdas is a Hindi/Sanskrit word meaning “Servant of God.” This interface will “serve” as a way to add new things to an agent in a more transparent way. It is an integration of high-level architectural elements for an intelligent agent. The program uses message broker, RabbitMQ, in order to transfer messages from one system to another.
+Devdas is a Hindi/Sanskrit word meaning “Servant of God.” Devdas will “serve” the user rather than having the user serve the program, as is too often the case. 
+
+
 
 This interface is written in Java and Python.
 
 ## Table of Contents
-* [Exchange](https://github.com/wtepfenhart/Devdas/wiki/Exchange)
+* [[Architecture|Devdas Architecture]]
+* [[Exchange|Exchange]]
 * [Routing](https://github.com/wtepfenhart/Devdas/wiki/Routing)
 * [Log](https://github.com/wtepfenhart/Devdas/wiki/Log)
 * [Command Service](https://github.com/wtepfenhart/Devdas/wiki/Command-Service)   
