@@ -14,3 +14,5 @@ What follows below is our wall of Fame!
 2. Brandon is nurturing a java program, a DevdasAbstractMain, which can be used as the base for all other components
 3. Lauren Niesz has begun the process of documenting Devdas and making sure this it is valuable resource for other researchers.
 4. Paschal is writing an implementation of intention model which severs at the core of Devdas in terms of deciding what has been requested of it.
+
+Now that you've been impressed it is time to meet [Devdas [Devdas]]
