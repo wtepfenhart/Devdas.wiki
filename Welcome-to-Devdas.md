@@ -24,9 +24,3 @@ The generic program is an example of the most minimal amount of code for somethi
 
 
 
-## Contributors
-William Tepfenhart   
-
-Brandon Johnson   
-
-Lauren Niesz
