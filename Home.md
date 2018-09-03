@@ -13,9 +13,9 @@ At Monmouth University, we put your name up on our Wall of Fame.
 * Paschal 
  
 ###Contributions: In projects like this things start small and build to significance.
-1. Set up initial message backbones using RabbitMQ
-2. Brandon is nurturing a java program, a DevdasAbstractMain, which can be used as the base for all other components
+1. Set up initial message backbone using RabbitMQ
+2. Brandon is nurturing a java program, DevdasAbstractMain, which can be used as the base for all other components written in Java
 3. Lauren Niesz has begun the process of documenting Devdas and making sure this it is valuable resource for other researchers.
-4. Paschal is writing an implementation of intention model which severs at the core of Devdas in terms of deciding what has been requested of it.
+4. Paschal is writing an implementation of an intention model which serves the Devdas functionality of deciding what has been requested of it.
 
 Now that you've been impressed it is time to meet [[Devdas|Introduction to Devdas]]
