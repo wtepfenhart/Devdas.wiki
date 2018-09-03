@@ -2,10 +2,6 @@
 
 Devdas is a Hindi/Sanskrit word meaning “Servant of God.” Devdas will “serve” the user rather than having the user serve the program, as is too often the case. 
 
-
-
-This interface is written in Java and Python.
-
 ## Table of Contents
 * [[Architecture|Devdas Architecture]]
 * [[Exchange|Exchange]]
@@ -13,7 +9,6 @@ This interface is written in Java and Python.
 * [Log](https://github.com/wtepfenhart/Devdas/wiki/Log)
 * [Command Service](https://github.com/wtepfenhart/Devdas/wiki/Command-Service)   
 * How to Use Devdas
-* Contributors
 
 ## How to Use Devdas   
 ### Generic Program   
