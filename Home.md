@@ -6,13 +6,14 @@ At Monmouth University, we put your name up on our Wall of Fame.
 
 # The Wall of Fame
 ## 2018 Contributions and Contributors
-###Contributors
+### Contributors
 * William Tepfenhart (Professor)   
 * Brandon Johnson (BS CS Class of 2020)  
 * Lauren Niesz (MSIS Class of 2019)
 * Paschal 
  
-###Contributions: In projects like this things start small and build to significance.
+### Contributions
+In projects like this things start small and build to significance.
 1. Set up initial message backbone using RabbitMQ
 2. Brandon is nurturing a java program, DevdasAbstractMain, which can be used as the base for all other components written in Java
 3. Lauren Niesz has begun the process of documenting Devdas and making sure this it is valuable resource for other researchers.
