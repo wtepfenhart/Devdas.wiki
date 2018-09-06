@@ -12,12 +12,12 @@ At Monmouth University, we put your name up on our Wall of Fame.
 * Lauren Niesz (MSIS Class of 2019)
 * Nicholas-Jason Roache (MS CS Class of 2019)
 * Paschal Uchublio (MSIS Class of 2019)
-* John Neppel
-* Gregory Stickle
+* John Neppel (BS SE Class of 2019)
+* Gregory Stickle (BS CS Class of 2019)
 * Jaclyn Greening (BS CS Class of 2020)
 * William Jones (BS SE Class of 2019)
 * Joshua Schlanger (BS SE Class of 2019)
-* Jinhu Wang
+* Jinhu Wang (MS SE Class of 2020)
 
  
 ### Contributions
