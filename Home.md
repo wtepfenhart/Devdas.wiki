@@ -12,6 +12,12 @@ At Monmouth University, we put your name up on our Wall of Fame.
 * Lauren Niesz (MSIS Class of 2019)
 * Nicholas-Jason Roache (MS CS Class of 2019)
 * Paschal Uchublio (MSIS Class of 2019)
+* John Neppel
+* Gregory Stickle
+* Jaclyn Greening (BS CS Class of 2020)
+* William Jones (BS SE Class of 2019)
+* Joshua Schlanger (BS SE Class of 2019)
+* Jinhu Wang
 
  
 ### Contributions
@@ -21,5 +27,10 @@ In projects like this things start small and build to significance.
 3. Lauren Niesz has begun the process of documenting Devdas and making sure this it is valuable resource for other researchers.
 4. Paschal is writing an implementation of an intention model which serves the Devdas functionality of deciding what has been requested of it.
 5. Nicolas-Jason will be working on the input text functionality.
+6. Gregory is working on a quantum computing program trying to address scheduling
+7. Jacyln Greening is developing the system monitor program.
+8. Will and Josh are working on the attention capability.
+9. Jinhu Wan is working on a emotion recognition system.
+
 
 Now that you've been impressed it is time to meet [[Devdas|Introduction to Devdas]]
