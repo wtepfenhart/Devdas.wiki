@@ -31,6 +31,7 @@ In projects like this things start small and build to significance.
 7. Jacyln Greening is developing the system monitor program.
 8. Will and Josh are working on the attention capability.
 9. Jinhu Wan is working on a emotion recognition system.
+10. John Neppel is working on the logging functionality.
 
 
 Now that you've been impressed it is time to meet [[Devdas|Introduction to Devdas]]
