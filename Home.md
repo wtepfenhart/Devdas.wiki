@@ -11,7 +11,6 @@ At Monmouth University, we put your name up on our Wall of Fame.
 * Brandon Johnson (BS CS Class of 2020)  
 * Lauren Niesz (MSIS Class of 2019)
 * Nicholas-Jason Roache (MS CS Class of 2019)
-* Paschal Uchublio (MSIS Class of 2019)
 * John Neppel (BS SE Class of 2019)
 * Gregory Stickle (BS CS Class of 2019)
 * Jaclyn Greening (BS CS Class of 2020)
@@ -25,13 +24,12 @@ In projects like this things start small and build to significance.
 1. Set up initial message backbone using RabbitMQ
 2. Brandon is nurturing a java program, DevdasAbstractMain, which can be used as the base for all other components written in Java
 3. Lauren Niesz has begun the process of documenting Devdas and making sure this it is valuable resource for other researchers.
-4. Paschal is writing an implementation of an intention model which serves the Devdas functionality of deciding what has been requested of it.
-5. Nicolas-Jason will be working on the input text functionality.
-6. Gregory is working on a quantum computing program trying to address scheduling
-7. Jacyln Greening is developing the system monitor program.
-8. Will and Josh are working on the attention capability.
-9. Jinhu Wan is working on a emotion recognition system.
-10. John Neppel is working on the logging functionality.
+4. Nicolas-Jason will be working on the input text functionality.
+5. Gregory is working on a quantum computing program trying to address scheduling
+6. Jacyln Greening is developing the system monitor program.
+7. Will and Josh are working on the attention capability.
+8. Jinhu Wan is working on a emotion recognition system.
+9. John Neppel is working on the logging functionality.
 
 
 Now that you've been impressed it is time to meet [[Devdas|Introduction to Devdas]]
