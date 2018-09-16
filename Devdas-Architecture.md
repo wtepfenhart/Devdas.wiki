@@ -2,11 +2,11 @@ The Devdas system is an integration platform of high-level architectural element
 
 Devdas uses a message broker, RabbitMQ, in order to transfer messages from one component agent to another based on: direct messaging, topic based messaging, and broadcasting. One can divide the architecture into five major classes of components: system components, input components, output components, control components, and the skill components.
 
-![Core Architecture](https://github.com/wtepfenhart/Images/blob/master/Core%20Architecture.png)
+![Core Architecture](https://github.com/wtepfenhart/Images/blob/master/DevdasCore/Core%20Architecture.png)
 
 The figure below shows the 'potential' design of the skill components. At the core is the abstract base class, Generic Agent. Actually the name for this base class is not yet finalized and the fight is between GenericAgent, DevdasAbstractMain, or DevdasBaseMain. 
 
-![](https://github.com/wtepfenhart/Images/blob/master/Devdas%20Skills.png)
+![](https://github.com/wtepfenhart/Images/blob/master/DevdasCore/Devdas%20Skills.png)
 
 The initial design for DevdasBaseMain is shown in the figure below. The main concept is that it provides all of the system level functionality that is necessary for a skill components to fit into the main architecture:
 * responding to system level control messages
@@ -15,4 +15,4 @@ The initial design for DevdasBaseMain is shown in the figure below. The main con
 * connecting to RabbitMQ
 * providing a uniform message format across components for system, functional, and logging messages.
 
-![DevdasBaseMain](https://github.com/wtepfenhart/Images/blob/master/Devdas%20Main.png)
+![DevdasBaseMain](https://github.com/wtepfenhart/Images/blob/master/DevdasCore/Devdas%20Main.png)
