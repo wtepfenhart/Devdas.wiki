@@ -8,11 +8,13 @@ The figure below shows the 'potential' design of the skill components. At the co
 
 ![](https://github.com/wtepfenhart/Images/blob/master/DevdasCore/Devdas%20Skills.png)
 
+ [[STTAgent|SpeechToText]] | [[GUIAgent|GUI]] |  [[TTSAgent|TextToSpeech]] |  [[VisionAgent|FaceRecognition]] |  [[DatastoreAgent|DBMS]] |  [[IntentAgent|TextToIntent]]
+
 The initial design for DevdasBaseMain is shown in the figure below. The main concept is that it provides all of the system level functionality that is necessary for a skill components to fit into the main architecture:
-* responding to system level control messages
-* responding to messages of a functional nature
-* logging state changes and error messages into a common log file
-* connecting to RabbitMQ
-* providing a uniform message format across components for system, functional, and logging messages.
+* Responding to system level control messages
+* Responding to messages of a functional nature
+* Logging state changes and error messages into a common log file
+* Connecting to RabbitMQ
+* Providing a uniform message format across components for system, functional, and logging messages.
 
 ![DevdasBaseMain](https://github.com/wtepfenhart/Images/blob/master/DevdasCore/Devdas%20Main.png)
