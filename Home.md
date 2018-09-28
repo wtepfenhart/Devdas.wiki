@@ -5,7 +5,7 @@ Then one fine winter day, when sitting at your desk (the one on the roof of the 
 At Monmouth University, we put your name up on our Wall of Fame. 
 
 # The Wall of Fame
-## 2018 Contributions and Contributors
+## 2018 Contributors and Contributions
 ### Contributors
 * William Tepfenhart (Professor)   
 * Brandon Johnson (BS CS Class of 2020)  
