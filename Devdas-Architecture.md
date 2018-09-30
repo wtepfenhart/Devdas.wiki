@@ -4,7 +4,7 @@ Devdas uses a message broker, RabbitMQ, in order to transfer messages from one c
 
 ![Core Architecture](https://github.com/wtepfenhart/Images/blob/master/DevdasCore/Core%20Architecture.png)
 
-The figure below shows the 'potential' design of the skill components. At the core is the abstract base class, Generic Agent. Actually the name for this base class is not yet finalized and the fight is between GenericAgent, DevdasAbstractMain, or DevdasBaseMain. 
+The figure below shows the 'potential' design of the skill components. At the core is the abstract base class, DevdasCore. Actually the name for this base class took a long time to finalize and the fight was between GenericAgent, DevdasAbstractMain, or DevdasBaseMain. So none of them won.
 
 ![](https://github.com/wtepfenhart/Images/blob/master/DevdasCore/Devdas%20Skills.png)
 
