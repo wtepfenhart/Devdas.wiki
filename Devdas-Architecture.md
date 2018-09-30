@@ -4,13 +4,16 @@ Devdas uses a message broker, RabbitMQ, in order to transfer messages from one c
 
 ![Core Architecture](https://github.com/wtepfenhart/Images/blob/master/DevdasCore/Core%20Architecture.png)
 
+The figure below shows how the basic system management components are related. The SystemLogger component implements the Logger interface. It has no connection from it to the rest of the system. All other components talk to it. The SystemManager and SystemMonitor components both implement the SystemRecieve interface while utilizing the SystemPublish interface to interact with the system.
+![System Component Architecture](https://github.com/wtepfenhart/Images/blob/master/DevdasCore/Devdas%20System%20Components%20Architecture.png)
+ 
 The figure below shows the 'potential' design of the skill components. At the core is the abstract base class, DevdasCore. Actually the name for this base class took a long time to finalize and the fight was between GenericAgent, DevdasAbstractMain, or DevdasBaseMain. So none of them won.
 
 ![](https://github.com/wtepfenhart/Images/blob/master/DevdasCore/Devdas%20Skills.png)
 
  [[STTAgent|SpeechToText]] | [[GUIAgent|GUI]] |  [[TTSAgent|TextToSpeech]] |  [[VisionAgent|FaceRecognition]] |  [[DatastoreAgent|DBMS]] |  [[IntentAgent|TextToIntent]]
 
-The initial design for DevdasBaseMain is shown in the figure below. The main concept is that it provides all of the system level functionality that is necessary for a skill components to fit into the main architecture:
+The initial design for DevdasCore is shown in the figure below. The main concept is that it provides all of the system level functionality that is necessary for a skill components to fit into the main architecture:
 * Responding to system level control messages
 * Responding to messages of a functional nature
 * Logging state changes and error messages into a common log file
