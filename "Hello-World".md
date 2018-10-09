@@ -1,4 +1,4 @@
-Below are snippets of our most basic level of use for Devdas. It shows the minimum amount of code for something to work in our architecture.
+Below are the main methods for the Hello World Input program and the Hello World Output program. It shows the minimum amount of code for something to work in our architecture.
 
 
 
