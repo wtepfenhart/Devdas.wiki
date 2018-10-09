@@ -14,7 +14,7 @@ Hello World Input:
 		HelloWorldInput tester = new HelloWorldInput(config);
 
 		tester.run();
-	}
+	}}
 
 Hello World Output:
 
@@ -29,4 +29,4 @@ Hello World Output:
 
 		tester.run();
 
-	}
+	}}
