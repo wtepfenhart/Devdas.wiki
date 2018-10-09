@@ -1,0 +1,1 @@
+My name is Lauren Niesz and I am a graduate student in the Management Information Systems program. 
