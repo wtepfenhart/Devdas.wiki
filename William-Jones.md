@@ -1,1 +1,1 @@
-See [Joshua Schlanger[Joshua Schlanger]].
+See [[Joshua Schlanger|Joshua Schlanger]].
