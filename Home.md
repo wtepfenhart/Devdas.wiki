@@ -7,17 +7,17 @@ At Monmouth University, we put your name up on our Wall of Fame.
 # The Wall of Fame
 ## 2018 Contributors and Contributions
 ### Contributors
-* William Tepfenhart (Professor)   
-* Brandon Johnson (BS CS Class of 2020)  
+* [[William Tepfenhart|William Tepfenhart]] (Professor)   
+* [[Brandon Johnson Niesz|Brandon Johnson]] (BS CS Class of 2020)  
 * [[Lauren Niesz|Lauren Niesz]] (MSIS Class of 2019)
-* Nicholas-Jason Roache (MS CS Class of 2019)
-* John Neppel (BS SE Class of 2019)
-* Gregory Stickle (BS CS Class of 2019)
-* Jaclyn Greening (BS CS Class of 2020)
+* [[Nicholas-Jason Roache|Nicholas-Jason Roache]] (MS CS Class of 2019)
+* [[John Neppel|John Neppel]] (BS SE Class of 2019)
+* [[Gregory Stickle|Gregory Stickle]] (BS CS Class of 2019)
+* [[Jaclyn Greening|Jaclyn Greening]] (BS CS Class of 2020)
 * [[William Jones|William Jones]] (BS SE Class of 2019)
 * [[Joshua Schlanger|Joshua Schlanger]] (BS SE Class of 2019)
-* Jinhu Wang (MS SE Class of 2020)
-* Nicolas Vail-Stein (MS SE Class of 2020)
+* [[Jinhu Wang|Jinhu Wang]] (MS SE Class of 2020)
+* [[Nicolas Vail-Stein|Nicolas Vail-Stein]] (MS SE Class of 2020)
 
  
 ### Contributions
