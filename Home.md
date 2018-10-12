@@ -8,7 +8,7 @@ At Monmouth University, we put your name up on our Wall of Fame.
 ## 2018 Contributors and Contributions
 ### Contributors
 * [[William Tepfenhart|William Tepfenhart]] (Professor)   
-* [[Brandon Johnson Niesz|Brandon Johnson]] (BS CS Class of 2020)  
+* [[Brandon Johnson|Brandon Johnson]] (BS CS Class of 2020)  
 * [[Lauren Niesz|Lauren Niesz]] (MSIS Class of 2019)
 * [[Nicholas-Jason Roache|Nicholas-Jason Roache]] (MS CS Class of 2019)
 * [[John Neppel|John Neppel]] (BS SE Class of 2019)
