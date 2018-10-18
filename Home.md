@@ -23,7 +23,7 @@ At Monmouth University, we put your name up on our Wall of Fame.
 ### Contributions
 In projects like this things start small and build to significance.
 1. Set up initial message backbone using RabbitMQ
-2. Brandon is nurturing a java program, DevdasAbstractMain, which can be used as the base for all other components written in Java
+2. Brandon nurtured a java program, DevdasCore, which can be used as the base for all other components written in Java.He is now supporting that program while developing an intention agent.
 3. Lauren Niesz has begun the process of documenting Devdas and making sure this it is valuable resource for other researchers.
 4. Nicolas-Jason will be working on the input text functionality.
 5. Gregory is working on a quantum computing program trying to address scheduling
