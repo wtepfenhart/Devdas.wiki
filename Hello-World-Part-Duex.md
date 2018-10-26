@@ -1,4 +1,4 @@
-# HelloWorld Input
+# HelloWorld Output
 
 
 Steps on how to start a HelloWorld program in the Devdas Core. 
