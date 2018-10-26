@@ -1,7 +1,7 @@
 # HelloWorld Input
 
 
-Steps on how to start a HelloWorld program in the Devdas Core. 
+Steps on how to start a full HelloWorld program in the Devdas Core. 
 
 
 ***
