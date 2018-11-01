@@ -18,6 +18,7 @@ At Monmouth University, we put your name up on our Wall of Fame.
 * [[Joshua Schlanger|Joshua Schlanger]] (BS SE Class of 2019)
 * [[Jinhu Wang|Jinhu Wang]] (MS SE Class of 2020)
 * [[Nicolas Vail-Stein|Nicolas Vail-Stein]] (MS SE Class of 2020)
+* [[Hamza Zafar| Hamza Zafar]] (MS SE Class of 2020)
 
  
 ### Contributions
@@ -32,6 +33,7 @@ In projects like this things start small and build to significance.
 8. Jinhu Wan is working on a emotion recognition system.
 9. John Neppel is working on the logging functionality.
 10. Nicolas will be working on the system manager.
+11. Hamza is working on the Jokes agent.
 
 
 Now that you've been impressed it is time to meet [[Devdas|Introduction to Devdas]]
