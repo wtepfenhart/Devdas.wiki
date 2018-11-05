@@ -1,1 +1,1 @@
-See [[William Jones|William Jones]].
+Insert short biography here.
