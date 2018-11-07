@@ -28,7 +28,7 @@ import devdas.Configuration;
 ## #2
 
 
-The next step in creating a HelloWorld Output program is to indicate which route in RabbitMQ is to be where this program will respond to. This class responds with a message with the indicated route.
+The next step in creating a HelloWorld Output program is to indicate which route in RabbitMQ is to be where this program will respond to. This class responds with a message with the indicated route. This agent assigns a route, but is not aware of how the route is created.
 
 ```Java
 public class Say implements AgentReaction{
