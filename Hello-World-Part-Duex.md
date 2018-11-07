@@ -61,7 +61,7 @@ There are two virtual methods that must be edited for user's proper usage of thi
 ### A. initializeAgentReactions()
 
 
-In this method, the program establishes what the program will be looking for from the chosen route (in this case, "Say"). 
+In this method, the program will creates the agent reaction from the agent reaction and assigns a route given the agent reaction. In this example, the agent reaction is Say() and the route assigned is "Announcement." 
 
 ```Java
 public void initializeAgentReactions()
@@ -75,7 +75,7 @@ public void initializeAgentReactions()
 ### B. agentActivity()
 
 
-This method, in the Output scenario, does nothing but sleep for 10 milliseconds at a time.
+This method, in the Output scenario, does nothing but sleep for 10 milliseconds at a time. 
 
 
 ```Java
