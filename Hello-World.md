@@ -48,7 +48,7 @@ public void initializeAgentReactions()
 ### B. agentActivity()
 
 
-In this method, there will be various items that the user must input being that this is what will be called repeatedly by the Devdas run method.
+In this method, there will be various items that the user must input being that this is what will be called repeatedly by the Devdas run method. This is a preliminary set of actions where mainly surface-level functionality is executed.
 
 
 ```Java
