@@ -35,7 +35,7 @@ There are two virtual methods that must be edited for user's proper usage of thi
 ### A. initializeAgentReactions()
 
 
-In this method, there will be no parameters being that this is for the Input for HelloWorld. This method does not respond given that there are no outputs.
+In this method, there will be no parameters being that this is for the Input for HelloWorld. This method does not respond given that it is not intended to receive any messages; it is meant to be a direct interface.
 
 
 ```Java
